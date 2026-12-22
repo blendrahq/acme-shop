@@ -79,6 +79,7 @@
     },
     login: function () {
       if (user()) { location.replace('account.html'); return; }
+      $('#demo-fill').addEventListener('click', function () { $('#email').value = ACCOUNT.email; $('#password').value = ACCOUNT.password; });
       $('#login-form').addEventListener('submit', function (e) {
         e.preventDefault();
         var ok = $('#email').value.trim().toLowerCase() === ACCOUNT.email && $('#password').value === ACCOUNT.password;
