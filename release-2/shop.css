@@ -24,6 +24,7 @@ h2 { font-size:20px; margin:28px 0 12px; }
 .btn:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible { outline:3px solid #7fc8ba; outline-offset:2px; }
 form.stack { display:flex; flex-direction:column; gap:14px; max-width:420px; }
 label { display:flex; flex-direction:column; gap:6px; font-weight:600; }
+.field { display:flex; flex-direction:column; gap:6px; }
 input, select { font:inherit; padding:10px 12px; border:1px solid #9aa5b4; border-radius:8px; background:#fff; color:var(--ink); }
 .hint { color:var(--soft); font-size:14px; }
 .msg { padding:12px 14px; border-radius:8px; margin:0 0 16px; }
