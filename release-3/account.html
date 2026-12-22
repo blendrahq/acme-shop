@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en" data-release="3">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>My account · Acme Shop</title>
+<link rel="stylesheet" href="shop.css">
+</head>
+<body data-page="account">
+<header class="top" id="top"></header>
+<main>
+<h1 id="welcome">Welcome back</h1>
+<p class="hint" id="acc-email"></p>
+<h2>Your profile</h2>
+<p class="msg good" id="saved" role="status" hidden>Profile saved</p>
+<form class="stack" id="profile-form">
+<label for="name">Display name<input id="name" name="name" type="text" autocomplete="off"></label>
+<div><button class="btn" type="submit">Save changes</button></div>
+</form>
+<h2>Your orders</h2>
+<table><thead><tr><th>Order</th><th>Date</th><th>Total</th><th>Status</th></tr></thead><tbody id="orders"></tbody></table>
+<div class="row"><button class="btn plain" type="button" id="signout">Sign out</button></div>
+</main>
+<footer class="foot" id="foot"></footer>
+<script src="shop.js"></script>
+</body>
+</html>

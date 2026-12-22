@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en" data-release="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Cart · Acme Shop</title>
+<link rel="stylesheet" href="shop.css">
+</head>
+<body data-page="cart">
+<header class="top" id="top"></header>
+<main>
+<h1>Your cart</h1>
+<p id="empty" hidden>Your cart is empty. <a href="index.html">See the products</a></p>
+<div id="full" hidden>
+<table><thead><tr><th>Product</th><th>Quantity</th><th>Price</th><th><span class="hint">Change</span></th></tr></thead><tbody id="lines"></tbody></table>
+<div class="row"><p class="total" id="total"></p><a class="btn" href="checkout.html">Checkout</a></div>
+</div>
+</main>
+<footer class="foot" id="foot"></footer>
+<script src="shop.js"></script>
+</body>
+</html>

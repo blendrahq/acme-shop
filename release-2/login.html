@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en" data-release="2">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Sign in · Acme Shop</title>
+<link rel="stylesheet" href="shop.css">
+</head>
+<body data-page="login">
+<header class="top" id="top"></header>
+<main>
+<h1>Sign in to your account</h1>
+<p class="msg bad" id="login-error" role="alert" hidden>Wrong email or password</p>
+<form class="stack" id="login-form" novalidate>
+<label for="email">Email<input id="email" name="email" type="email" autocomplete="username"></label>
+<label for="password">Password<input id="password" name="password" type="password" autocomplete="current-password"></label>
+<div><button class="btn" type="submit">Sign in</button></div>
+<p class="hint">Test account: dana@acme-shop.test, password shop-demo-1</p>
+</form>
+</main>
+<footer class="foot" id="foot"></footer>
+<script src="shop.js"></script>
+</body>
+</html>

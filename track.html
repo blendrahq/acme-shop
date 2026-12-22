@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en" data-release="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Track order · Acme Shop</title>
+<link rel="stylesheet" href="shop.css">
+</head>
+<body data-page="track">
+<header class="top" id="top"></header>
+<main>
+<h1>Track an order</h1>
+<form class="stack" id="track-form">
+<label for="order-number">Order number<input id="order-number" name="order-number" type="text" inputmode="numeric" placeholder="For example 1042"></label>
+<div><button class="btn" type="submit">Track</button></div>
+</form>
+<p class="msg good" id="track-result" role="status" hidden style="margin-top:16px"></p>
+<p class="msg bad" id="track-missing" role="alert" hidden style="margin-top:16px">We could not find that order</p>
+</main>
+<footer class="foot" id="foot"></footer>
+<script src="shop.js"></script>
+</body>
+</html>

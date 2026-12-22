@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en" data-release="3">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Checkout · Acme Shop</title>
+<link rel="stylesheet" href="shop.css">
+</head>
+<body data-page="checkout">
+<header class="top" id="top"></header>
+<main>
+<h1>Checkout</h1>
+<p id="nothing" hidden>There is nothing to check out. <a href="index.html">See the products</a></p>
+<form class="stack" id="checkout-form">
+<p class="total" id="sum"></p>
+<label for="full-name">Full name<input id="full-name" name="full-name" type="text" required></label>
+<label for="address">Address<input id="address" name="address" type="text" required></label>
+<label for="city">City<input id="city" name="city" type="text" required></label>
+<div><button class="btn" type="submit">Place order</button></div>
+<p class="hint">This is a demo. No order is sent and nothing is charged.</p>
+</form>
+</main>
+<footer class="foot" id="foot"></footer>
+<script src="shop.js"></script>
+</body>
+</html>

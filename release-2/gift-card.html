@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en" data-release="2">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Gift cards · Acme Shop</title>
+<link rel="stylesheet" href="shop.css">
+</head>
+<body data-page="gift">
+<header class="top" id="top"></header>
+<main>
+<h1>Send a gift card</h1>
+<p class="msg good" id="added" role="status" hidden></p>
+<form class="stack" id="gift-form">
+<label for="amount">Amount<select id="amount" name="amount"><option value="25">$25</option><option value="50">$50</option><option value="100">$100</option></select></label>
+<label for="recipient">Recipient name<input id="recipient" name="recipient" type="text"></label>
+<div><button class="btn" type="submit">Add gift card to cart</button></div>
+</form>
+</main>
+<footer class="foot" id="foot"></footer>
+<script src="shop.js"></script>
+</body>
+</html>
